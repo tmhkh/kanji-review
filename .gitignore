@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+backend/.local/
+backend/.lambda_package/
+node_modules/
+dist/
+*.tsbuildinfo
+cdk.out/
+# 実際のプリントの写真を誤って登録しないため
+*.jpg
+*.jpeg
+*.heic

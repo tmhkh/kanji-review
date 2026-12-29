@@ -1,0 +1,8 @@
+-r requirements.txt
+httpx
+moto[dynamodb]>=5
+mypy
+pytest
+pytest-cov
+ruff
+uvicorn
