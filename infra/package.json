@@ -1,0 +1,21 @@
+{
+  "name": "kanji-review-infra",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "cdk": "cdk"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.280.0",
+    "constructs": "^10.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "aws-cdk": "^2.1152.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

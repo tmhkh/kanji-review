@@ -17,3 +17,4 @@ cdk.out/
 *.jpg
 *.jpeg
 *.heic
+cdk.context.json

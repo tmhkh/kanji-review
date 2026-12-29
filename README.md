@@ -10,7 +10,7 @@
 - 学年別漢字配当表(1,026字)で未習の漢字を確かめる
 - 同じ家族として登録した人どうしで、データを共有する
 
-まだないもの: 丸付けしたプリントの撮影と記録、復習時期の自動調整、AWS へのデプロイ。
+まだないもの: 丸付けしたプリントの撮影と記録、復習時期の自動調整。
 プリントには、撮影に備えて QR コード(プリントの番号だけ)と四隅の目印を入れてあります。
 
 ## 手元で動かす
@@ -32,7 +32,7 @@ npm ci
 npm run dev
 ```
 
-<http://localhost:5178> を開きます。VS Code では「Full Stack」で両方を起動できます(`backend/.venv` を Python に選んでおきます)。
+<http://localhost:5180> を開きます。VS Code では「Full Stack」で両方を起動できます(`backend/.venv` を Python に選んでおきます)。
 
 例文の自動作成を試すときは、AWS にログインしたうえで `BEDROCK_MODEL_ID` も設定します(`backend/.env.example` を参照)。
 利用量に応じて料金がかかります。Bedrock に送るのは言葉と学年だけです。
@@ -42,7 +42,12 @@ npm run dev
 ```powershell
 cd backend; ruff check .; ruff format --check .; mypy; pytest --cov=app
 cd frontend; npm run build
+cd infra; npm run typecheck; npm test
 ```
+
+## AWS へのデプロイ
+
+[infra/README.md](infra/README.md) を参照してください。
 
 ## 印刷
 
